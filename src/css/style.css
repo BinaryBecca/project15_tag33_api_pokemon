@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+@font-face {
+  font-family: "Pokemon";
+  src: url("../fonts/Pokemon_Classic.ttf");
+}
+
+body {
+  font-size: 100%;
+  color: black;
+  background-color: #f5f5dc;
+  font-family: "Pokemon", Arial, Helvetica, sans-serif;
+}
+
+/* #Pokeball Page */
+#clickTheBall > img:hover,
+#clickFlyingPikachu > img:hover {
+  cursor: pointer;
+}
+
+#shadowOfBall {
+  width: 6rem;
+  height: 2rem;
+  background-color: rgba(0, 0, 0, 0.288);
+  border-radius: 50%;
+  margin-bottom: 2rem;
+}
+
+/* @keyframes growBigger {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(5);
+  }
+}
+
+#clickTheBall.growBigger {
+  animation: growBiggerOnce 200s ease-out forwards;
+} */
+
+/* #Pikachu Page */
+@keyframes pikachuRightLeft {
+  0% {
+    transform: translateX(-800%) scaleX(1);
+  }
+  49% {
+    transform: translateX(800%) scaleX(1);
+  }
+  50% {
+    transform: translateX(800%) scaleX(-1);
+  }
+  99% {
+    transform: translateX(-800%) scaleX(-1);
+  }
+  100% {
+    transform: translateX(-800%) scaleX(-1);
+  }
+}
+/* @keyframes pikachuRightLeft {
+  0%,
+  100% {
+    transform: translateX(0%) scaleX(1);
+  }
+  25% {
+    transform: translateX(500%) scaleX(-1);
+  }
+  50% {
+    transform: translateX(0%) scaleX(1);
+  }
+  75% {
+    transform: translateX(-500%) scaleX(-1);
+  }
+} */
+
+#clickFlyingPikachu img {
+  animation: pikachuRightLeft 15s ease-out infinite;
+}
+
+/* # Main Page */
+#pokemonLogoImg {
+  margin-top: 1rem;
+}
+
+#searchBar {
+  width: 25rem;
+}
+
+#searchBar::placeholder {
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+#searchBar,
+#pokemonTypes {
+  font-size: 0.8rem;
+  padding: 1rem;
+  margin: 1rem;
+  border: 2px solid black;
+  border-radius: 5rem;
+  font-weight: bold;
+}
